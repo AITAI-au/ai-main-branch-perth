@@ -1,36 +1,54 @@
-# AI Main Branch Perth 🌿
+# AI Main Branch Perth 🌲
 
-AI Main Branch Perth is a community workshop for people who want to learn, experiment, and build useful things with AI together.
+AI Main Branch Perth is a curated community for ambitious AI practitioners, builders, and leaders who want to sharpen their thinking through real attempts, high-signal peer exchange, and grounded experimentation.
 
-We bring people, local knowledge, and practical problems into the same room. You do not need prior AI experience or a startup idea—curiosity, care, and a willingness to contribute are enough.
+This is a room for people actively building, testing, leading, or thinking deeply about AI in real environments. We learn from what is actually happening in the work—not just from the news cycle or abstract opinion.
+
+## Why we exist
+
+AI Main Branch is building the leaders shaping Australia's future at the frontier of AI.
+
+In Perth, our focus is to create the room where practitioners strengthen their thinking, sharpen their capability, and stay ahead of what is next.
 
 ## What happens here
 
-- Builder events and practical workshops
-- Conversations about AI, its limits, and its local impacts
-- Collaborative learning across research, design, testing, documentation, and code
-- Connections between people with problems and people who want to help
+- High-signal practitioner sessions and focused discussions
+- Builder lightning rounds: real demos, experiments, workflows, and failures
+- Frontier signals: what matters, why it matters, and where to look closer
+- Peer challenge that pressure-tests ideas with respect
+- Shared learning that members can reuse in their own work
 
-## Perth Pull Requests
+We favour substance over performance, real practice over generic takes, and contribution over passive attendance.
 
-Have a local problem, a useful idea, or something worth testing?
+## Our values
 
-**Perth Pull Requests** is our public contribution program: a place for local problems, small experiments, prototypes, and practical ways to help. It will have its own home at [AITAI-au/perth-pull-requests](https://github.com/AITAI-au/perth-pull-requests).
+### 1. Collective intelligence
 
-> If Perth were open source, what would your pull request be?
+Better thinking emerges when we challenge and learn from each other openly. We collaborate over ego.
 
-## Join us
+### 2. Hands-on first
 
-- Come to an event — see [events](events/README.md)
-- Help organise or host — see [MAINTAINERS.md](MAINTAINERS.md)
-- Improve this chapter’s documentation or event materials — see [CONTRIBUTING.md](CONTRIBUTING.md)
-- Understand our local approach — see [ways of working](docs/ways-of-working.md)
+We prioritise practical, actionable discussion grounded in real building and execution.
 
-## Our approach
+### 3. Constructive optimism
 
-We start with real people and real situations. We favour small, testable experiments over grand but untested plans, and we share learning as openly as we share successful outcomes.
+We shape the future through action—without fear-mongering or paralysis.
 
-We do not casually use private, sensitive, or culturally significant data. Prototypes are not production-ready simply because they work in a demo.
+## Joining the community
+
+AI Main Branch is intentionally curated through application, referral, and contribution signals. We look for curiosity, generosity, and real practice—not titles, hype, or brand association.
+
+[Apply to AI Main Branch](https://www.aitai.org.au/programs/aitai-ai-main-branch)
+
+Public events delivered in partnership with AITAI may be open to a wider audience. Attending one does not automatically make someone an AI Main Branch member.
+
+## Contribute to the chapter
+
+- Help steward the community — see [MAINTAINERS.md](MAINTAINERS.md)
+- Improve chapter documentation — see [CONTRIBUTING.md](CONTRIBUTING.md)
+- Understand our practical principles — see [ways of working](docs/ways-of-working.md)
+
+Perth Pull Requests may become a separate public contribution initiative. It is not the definition of, or an entry pathway into, AI Main Branch membership.
 
 ## AITAI
 
