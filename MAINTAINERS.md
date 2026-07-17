@@ -1,19 +1,32 @@
 # AI Main Branch Perth maintainers
 
-Maintainers help create a safe, welcoming, and useful local chapter. They look after the chapter’s events, documentation, and continuity; they do not own community contributions or participants’ ideas.
+Maintainers are stewards of the room. They protect the quality, trust, and continuity of AI Main Branch Perth so members can learn from real practice and contribute to collective intelligence.
+
+They do not own members' ideas, projects, or professional work. Their role is to create the conditions for strong participation and to leave the chapter healthier than they found it.
 
 ## Current maintainers
 
-Add the names or GitHub handles of the current chapter maintainers here before publishing the repository.
+Add the names or GitHub handles of current chapter maintainers here before publishing this repository.
 
-## What maintainers do
+## Stewardship responsibilities
 
-- Welcome participants and contributors
-- Keep event information current
-- Help uphold the community’s ways of working
-- Record key local decisions in the open
-- Help projects find an appropriate next step without claiming ownership of them
+- Curate for high-signal participation: curiosity, generosity, and real practice over status, hype, or volume.
+- Design sessions and conversations for contribution, not passive consumption.
+- Welcome members while maintaining the purpose and standard of the room.
+- Encourage practical sharing: demos, experiments, workflows, useful failures, and applied insights.
+- Uphold the AI Main Branch Community Guidelines and handle concerns with care.
+- Keep chapter documentation, decisions, and handovers clear enough for future maintainers.
+- Capture and recirculate useful insights, tools, and frameworks where appropriate.
+- Maintain alignment with AITAI's purpose and leadership.
 
-## Help maintain the chapter
+## Decision-making
 
-If you would like to help organise events, facilitate a session, improve documentation, or take on a local responsibility, open an issue describing the help you would like to offer.
+Major chapter decisions should be recorded clearly and made in service of the community's purpose: building practitioners' judgement, capability, and connection at the frontier of AI.
+
+Where a decision affects AITAI-wide direction, reputation, or policy, maintainers should seek AITAI leadership input.
+
+## Becoming a maintainer
+
+Maintenance is earned through sustained contribution, sound judgement, and care for the community—not simply through attendance or expertise.
+
+If you would like to help steward the chapter, describe the responsibility you would like to take on, relevant experience, and the capacity you can commit. Existing maintainers and AITAI leadership will consider the fit with the chapter's needs.
